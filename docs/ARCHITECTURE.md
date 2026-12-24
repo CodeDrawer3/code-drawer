@@ -183,7 +183,7 @@ class AIClient(Protocol):
 
 | 파일 | 하는 일 |
 | --- | --- |
-| `backend/ai/client.py` | `AIClient`와 `AI_PROVIDER`에 맞는 모델 고르기. `fake`는 비용 없이 정해진 답을 돌려줌 |
+| `backend/ai/client.py` | `AIClient`와 `AI_PROVIDER`에 맞는 모델 고르기. `fake`는 비용 없이 정해진 답을 돌려줌. 지금은 짧은 문장만 돌려주므로, F2를 시작할 때 형식에 맞는 JSON을 돌려주도록 넓힘 |
 | `backend/ai/providers/<모델>.py` | 실제 모델 연결. 팀이 정한 뒤 추가 |
 | `backend/ai/structured.py` | 답변을 JSON으로 읽고 형식 확인, 틀리면 한 번 다시 요청 |
 | `backend/ai/describe.py` | 설명과 분류, 서랍 추가 |

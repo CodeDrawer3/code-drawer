@@ -197,8 +197,8 @@ evaluation/
   "metric": "classification",
   "measured_at": "2027-01-02",
   "commit": "a1b2c3d",
-  "ai_provider": "fake",
-  "ai_model": null,
+  "ai_provider": "사용한 연결",
+  "ai_model": "사용한 모델",
   "score": 0.0,
   "correct": 0,
   "total": 0,
@@ -207,7 +207,7 @@ evaluation/
 }
 ```
 
-`calls`는 `correct`, `total` 대신 `precision`(정확한 비율), `recall`(찾은 비율)을 적습니다. `fake`로 잰 수치는 측정 코드를 시험한 것이므로 성과로 보고하지 않습니다.
+`calls`는 `correct`, `total` 대신 `precision`(정확한 비율), `recall`(찾은 비율)을 적습니다. `fake`로 잰 분류와 질문 수치는 실제 정확도가 아니므로 결과로 남기지 않습니다. 호출 관계는 AI를 쓰지 않으므로 `fake` 상태에서도 그대로 잴 수 있고, 이때 `ai_provider`와 `ai_model`은 `null`로 적습니다.
 
 ### 3.7 측정 일정
 
