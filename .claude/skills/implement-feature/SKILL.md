@@ -5,7 +5,7 @@ description: Code Drawer의 새 기능을 만들거나 기존 기능을 크게 �
 
 # 기능 구현
 
-1. **범위 확인:** `docs/PRD.md`에서 해당 기능(①~⑥)의 요구 사항을 찾는다. 이어서 관련 문서를 읽는다.
+1. **범위 확인:** `docs/PRD.md`에서 해당 기능(①~⑥)의 요구 사항을 찾는다. 이어서 관련 문서를 읽는다. [확정]은 그대로 따르고, [미정]은 임의로 정하지 않는다(뜻은 PRD의 "문서 읽는 법").
    - 서버와 데이터: `docs/ARCHITECTURE.md`, `docs/API.md`
    - 화면: `docs/UI_DESIGN.md`, `docs/API.md`
    - 테스트: `docs/TEST_PLAN.md`
